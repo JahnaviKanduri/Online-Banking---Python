@@ -1,0 +1,203 @@
+[2025-08-13 11:53:13,819 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-13 11:58:53,598 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-13 12:00:09,511 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-13 12:00:18,412 - INFO] - user account number is213905 and pin is123
+[2025-08-13 12:21:54,814 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-13 12:22:39,862 - INFO] - user account number is 213905 and pin is 123
+[2025-08-13 12:22:39,862 - WARNING] - User Not Found
+[2025-08-13 12:22:39,862 - WARNING] - Login Credentials Incorrect 213905 and 123
+[2025-08-13 12:22:52,312 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-13 12:23:02,250 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-13 12:23:02,252 - INFO] - User Successfully Login
+[2025-08-13 12:26:19,074 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-13 12:26:34,363 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-13 12:26:34,363 - INFO] - User Successfully Login
+[2025-08-13 12:28:33,859 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-13 12:28:43,864 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-13 12:28:43,864 - INFO] - User Successfully Login
+[2025-08-13 12:31:01,646 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-13 12:31:09,650 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-13 12:31:09,651 - INFO] - User Successfully Login
+[2025-08-13 12:32:06,281 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-13 12:32:13,833 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-13 12:32:13,833 - INFO] - User Successfully Login
+[2025-08-13 12:33:20,786 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-13 12:33:34,188 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-13 12:33:34,188 - INFO] - User Successfully Login
+[2025-08-13 12:33:34,189 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-13 12:47:23,104 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-13 12:47:34,856 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-13 12:47:34,856 - INFO] - User Successfully Login
+[2025-08-13 12:47:34,857 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-13 12:49:45,602 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-13 12:49:52,745 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-13 12:49:52,745 - INFO] - User Successfully Login
+[2025-08-13 12:49:52,746 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-13 12:53:13,995 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-13 12:53:27,321 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-13 12:53:27,321 - INFO] - User Successfully Login
+[2025-08-13 12:53:27,322 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-13 12:56:53,203 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-13 12:57:07,598 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-13 12:57:07,598 - INFO] - User Successfully Login
+[2025-08-13 12:57:07,599 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-13 12:57:20,103 - DEBUG] - User in Balance Page
+[2025-08-13 12:58:24,703 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-13 12:58:32,617 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-13 12:58:32,617 - INFO] - User Successfully Login
+[2025-08-13 12:58:32,618 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-13 12:58:35,278 - DEBUG] - User in History Page
+[2025-08-14 11:21:49,628 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-14 11:22:00,547 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-14 11:22:00,549 - INFO] - User Successfully Login
+[2025-08-14 11:22:00,549 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 11:22:10,613 - DEBUG] - User in Balance Page
+[2025-08-14 11:22:10,614 - INFO] - 458513 User Current Amount 1000
+[2025-08-14 11:22:28,412 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-14 11:22:38,284 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-14 11:22:38,284 - INFO] - User Successfully Login
+[2025-08-14 11:22:38,285 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 11:22:40,706 - DEBUG] - User in Withdraw Page
+[2025-08-14 11:22:44,857 - INFO] - 500 Withdraw Successfully and Current Amount  500
+[2025-08-14 11:22:55,913 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-14 11:23:03,192 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-14 11:23:03,192 - INFO] - User Successfully Login
+[2025-08-14 11:23:03,193 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 11:23:05,034 - DEBUG] - User in Balance Page
+[2025-08-14 11:23:05,034 - INFO] - 458513 User Current Amount 1000
+[2025-08-14 11:25:25,350 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-14 11:25:52,687 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-14 11:25:52,687 - INFO] - User Successfully Login
+[2025-08-14 11:25:52,688 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 11:27:58,792 - DEBUG] - User in Withdraw Page
+[2025-08-14 11:28:05,815 - INFO] - Insufficent Amount
+[2025-08-14 11:51:07,887 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-14 11:51:13,842 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-14 11:51:13,843 - INFO] - User Successfully Login
+[2025-08-14 11:51:13,843 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 11:51:44,073 - DEBUG] - User in Transfer Page
+[2025-08-14 11:51:54,092 - WARNING] - 400 User Not Found
+[2025-08-14 11:52:04,556 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-14 11:52:10,531 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-14 11:52:10,531 - INFO] - User Successfully Login
+[2025-08-14 11:52:10,531 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 11:52:12,155 - DEBUG] - User in Transfer Page
+[2025-08-14 11:52:24,276 - WARNING] - 12345 User Not Found
+[2025-08-14 11:53:41,195 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-14 11:53:47,825 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-14 11:53:47,826 - INFO] - User Successfully Login
+[2025-08-14 11:53:47,826 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 11:53:49,616 - DEBUG] - User in Transfer Page
+[2025-08-14 11:53:53,774 - INFO] - Receiver Account is 12345 and Amount is 420
+[2025-08-14 11:53:53,774 - INFO] - 420 Transfer Successfully and Current Amount  580
+[2025-08-14 12:29:29,426 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-14 12:29:34,782 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-14 12:29:34,782 - INFO] - User Successfully Login
+[2025-08-14 12:29:34,783 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:29:39,076 - DEBUG] - User in Balance Page
+[2025-08-14 12:29:39,077 - INFO] - 458513 User Current Amount 1000
+[2025-08-14 12:29:39,077 - INFO] - User Successfully Login
+[2025-08-14 12:29:39,077 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:29:48,213 - DEBUG] - User in Withdraw Page
+[2025-08-14 12:29:53,188 - INFO] - 520 Withdraw Successfully and Current Amount  480
+[2025-08-14 12:29:53,188 - INFO] - User Successfully Login
+[2025-08-14 12:29:53,189 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:29:57,151 - DEBUG] - User in Deposite Page
+[2025-08-14 12:30:11,530 - INFO] - 200 Deposite Successfully and Current Amount  680
+[2025-08-14 12:30:11,531 - INFO] - User Successfully Login
+[2025-08-14 12:30:11,531 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:30:23,810 - DEBUG] - User in Transfer Page
+[2025-08-14 12:30:33,286 - INFO] - Receiver Account is 12345 and Amount is 400
+[2025-08-14 12:30:33,286 - INFO] - 400 Transfer Successfully and Current Amount  280
+[2025-08-14 12:30:33,286 - INFO] - User Successfully Login
+[2025-08-14 12:30:33,287 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:30:58,616 - DEBUG] - User in Balance Page
+[2025-08-14 12:30:58,616 - INFO] - 458513 User Current Amount 280
+[2025-08-14 12:30:58,617 - INFO] - User Successfully Login
+[2025-08-14 12:30:58,617 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:30:59,998 - DEBUG] - User in Balance Page
+[2025-08-14 12:30:59,999 - INFO] - 458513 User Current Amount 280
+[2025-08-14 12:30:59,999 - INFO] - User Successfully Login
+[2025-08-14 12:30:59,999 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:32:30,185 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-14 12:32:35,537 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-14 12:32:35,537 - INFO] - User Successfully Login
+[2025-08-14 12:32:35,538 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:33:48,981 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-14 12:33:56,363 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-14 12:33:56,363 - INFO] - User Successfully Login
+[2025-08-14 12:33:56,364 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:36:00,365 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-14 12:36:12,464 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-14 12:36:12,464 - INFO] - User Successfully Login
+[2025-08-14 12:36:12,465 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:36:15,178 - DEBUG] - User in Balance Page
+[2025-08-14 12:36:15,178 - INFO] - 458513 User Current Amount 1000
+[2025-08-14 12:36:15,178 - INFO] - User Successfully Login
+[2025-08-14 12:36:15,179 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:36:18,370 - DEBUG] - User in Withdraw Page
+[2025-08-14 12:36:20,887 - INFO] - 500 Withdraw Successfully and Current Amount  500
+[2025-08-14 12:36:20,887 - INFO] - User Successfully Login
+[2025-08-14 12:36:20,888 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:36:22,185 - DEBUG] - User in Deposite Page
+[2025-08-14 12:36:25,452 - INFO] - 400 Deposite Successfully and Current Amount  900
+[2025-08-14 12:36:25,453 - INFO] - User Successfully Login
+[2025-08-14 12:36:25,453 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:36:30,268 - DEBUG] - User in Transfer Page
+[2025-08-14 12:36:37,110 - INFO] - Receiver Account is 12345 and Amount is 200
+[2025-08-14 12:36:37,110 - INFO] - 200 Transfer Successfully and Current Amount  700
+[2025-08-14 12:36:37,111 - INFO] - User Successfully Login
+[2025-08-14 12:36:37,111 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:36:38,299 - DEBUG] - User in History Page
+[2025-08-14 12:36:38,299 - INFO] - User Successfully Login
+[2025-08-14 12:36:38,300 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:40:23,549 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-14 12:40:29,461 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-14 12:40:29,461 - INFO] - User Successfully Login
+[2025-08-14 12:40:29,462 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:40:30,819 - DEBUG] - User in Balance Page
+[2025-08-14 12:40:30,819 - INFO] - 458513 User Current Amount 1000
+[2025-08-14 12:40:30,820 - INFO] - User Successfully Login
+[2025-08-14 12:40:30,820 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:40:32,404 - DEBUG] - User in Withdraw Page
+[2025-08-14 12:40:34,322 - INFO] - 300 Withdraw Successfully and Current Amount  700
+[2025-08-14 12:40:34,323 - INFO] - User Successfully Login
+[2025-08-14 12:40:34,323 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:40:35,362 - DEBUG] - User in Deposite Page
+[2025-08-14 12:40:39,499 - INFO] - 200 Deposite Successfully and Current Amount  900
+[2025-08-14 12:40:39,500 - INFO] - User Successfully Login
+[2025-08-14 12:40:39,500 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:40:44,069 - DEBUG] - User in Transfer Page
+[2025-08-14 12:40:49,130 - INFO] - Receiver Account is 12345 and Amount is 100
+[2025-08-14 12:40:49,130 - INFO] - 100 Transfer Successfully and Current Amount  800
+[2025-08-14 12:40:49,130 - INFO] - User Successfully Login
+[2025-08-14 12:40:49,131 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:40:50,397 - DEBUG] - User in History Page
+[2025-08-14 12:40:50,398 - INFO] - User Successfully Login
+[2025-08-14 12:40:50,399 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:43:20,097 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
+[2025-08-14 12:43:25,459 - INFO] - user account number is 458513 and pin is 2923
+[2025-08-14 12:43:25,460 - INFO] - User Successfully Login
+[2025-08-14 12:43:25,460 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:43:26,492 - DEBUG] - User in Balance Page
+[2025-08-14 12:43:26,492 - INFO] - 458513 User Current Amount 1000
+[2025-08-14 12:43:26,492 - INFO] - User Successfully Login
+[2025-08-14 12:43:26,493 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:43:27,609 - DEBUG] - User in Withdraw Page
+[2025-08-14 12:43:29,245 - INFO] - 300 Withdraw Successfully and Current Amount  700
+[2025-08-14 12:43:29,245 - INFO] - User Successfully Login
+[2025-08-14 12:43:29,246 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:43:30,759 - DEBUG] - User in Deposite Page
+[2025-08-14 12:43:33,758 - INFO] - 200 Deposite Successfully and Current Amount  900
+[2025-08-14 12:43:33,759 - INFO] - User Successfully Login
+[2025-08-14 12:43:33,759 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:43:34,946 - DEBUG] - User in Transfer Page
+[2025-08-14 12:43:39,106 - INFO] - Receiver Account is 12345 and Amount is 100
+[2025-08-14 12:43:39,106 - INFO] - 100 Transfer Successfully and Current Amount  800
+[2025-08-14 12:43:39,106 - INFO] - User Successfully Login
+[2025-08-14 12:43:39,107 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:43:40,166 - DEBUG] - User in History Page
+[2025-08-14 12:43:40,167 - INFO] - User Successfully Login
+[2025-08-14 12:43:40,167 - INFO] - ('1. Balance enquiry\n', '2. Withdraw\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit\n')
+[2025-08-14 12:43:41,596 - DEBUG] - User in Exit Page
+[2025-08-19 10:53:28,382 - INFO] - WELCOME TO THE ONLINE CODEGNAN BANKING
